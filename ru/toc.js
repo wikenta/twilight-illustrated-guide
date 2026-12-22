@@ -1,545 +1,545 @@
 window.BOOK_TOC = [
   {
     "id": "cover-introduction",
-    "title": "Cover & Introduction",
+    "title": "Обложка и введение",
     "children": [
       {
         "id": "introduction",
-        "title": "Introduction",
+        "title": "Введение",
         "children": []
       },
       {
         "id": "a-note-from-the-publisher",
-        "title": "A Note From the Publisher",
+        "title": "Слово издателя",
         "children": []
       }
     ]
   },
   {
     "id": "interview-with-stephenie-meyer-and-shannon-hale",
-    "title": "Interview with Stephenie Meyer and Shannon Hale",
+    "title": "Интервью Стефани Майер и Шеннон Хейл",
     "children": [
       {
         "id": "on-how-it-all-began",
-        "title": "On How It All Began",
+        "title": "О том, как всё началось",
         "children": []
       },
       {
         "id": "on-the-writing-process",
-        "title": "On The Writing Process",
+        "title": "О процессе написания",
         "children": []
       },
       {
         "id": "on-characters-coming-to-life",
-        "title": "On Characters Coming To Life",
+        "title": "О том, как персонажи оживают",
         "children": []
       },
       {
         "id": "on-the-rewards-of-writing",
-        "title": "On The Rewards Of Writing",
+        "title": "О наградах за писательство",
         "children": []
       },
       {
         "id": "on-endings-and-inevitability",
-        "title": "On Endings and Inevitability",
+        "title": "О финалах и неизбежности",
         "children": []
       },
       {
         "id": "on-criticism",
-        "title": "On Criticism",
+        "title": "О критике",
         "children": []
       },
       {
         "id": "on-breaking-dawn",
-        "title": "On Breaking Dawn",
+        "title": "О «Рассвете»",
         "children": []
       },
       {
         "id": "on-literary-inspirations",
-        "title": "On Literary Inspirations",
+        "title": "О литературных источниках вдохновения",
         "children": []
       },
       {
         "id": "on-eclipse",
-        "title": "On Eclipse",
+        "title": "О «Затмении»",
         "children": []
       },
       {
         "id": "on-finding-story-ideas",
-        "title": "On Finding Story Ideas",
+        "title": "О поиске идей для историй",
         "children": []
       },
       {
         "id": "on-celebrity-and-success",
-        "title": "On Celebrity and Success",
+        "title": "О славе и успехе",
         "children": []
       },
       {
         "id": "on-balancing-writing-and-life",
-        "title": "On Balancing Writing and Life",
+        "title": "О балансе между писательством и жизнью",
         "children": []
       },
       {
         "id": "on-reading-and-writing-for-young-adults",
-        "title": "On Reading and Writing for Young Adults",
+        "title": "О чтении и письме для молодых взрослых",
         "children": []
       }
     ]
   },
   {
     "id": "vampires",
-    "title": "Vampires",
+    "title": "Вампиры",
     "children": [
       {
         "id": "vampire-nature",
-        "title": "Vampire Nature",
+        "title": "Природа вампиров",
         "children": [
           {
             "id": "physical-characteristics",
-            "title": "Physical Characteristics",
+            "title": "Физические характеристики",
             "children": []
           },
           {
             "id": "abilities-and-limitations",
-            "title": "Abilities And Limitations",
+            "title": "Способности и ограничения",
             "children": []
           },
           {
             "id": "supernatural-abilities",
-            "title": "Supernatural Abilities",
+            "title": "Сверхъестественные способности",
             "children": []
           },
           {
             "id": "newborn-vampires",
-            "title": "Newborn Vampires",
+            "title": "Новообращённые вампиры",
             "children": []
           },
           {
             "id": "the-transformation-process",
-            "title": "The Transformation Process",
+            "title": "Процесс превращения",
             "children": []
           },
           {
             "id": "vampire-history",
-            "title": "Vampire History",
+            "title": "История вампиров",
             "children": []
           },
           {
             "id": "vampire-law",
-            "title": "Vampire Law",
+            "title": "Законы вампиров",
             "children": []
           },
           {
             "id": "vampire-myths",
-            "title": "Vampire Myths",
+            "title": "Мифы о вампирах",
             "children": []
           },
           {
             "id": "vampire-lifestyles-and-psychology",
-            "title": "Vampire Lifestyles And Psychology",
+            "title": "Образ жизни и психология вампиров",
             "children": []
           },
           {
             "id": "vampire-hybrids",
-            "title": "Vampire Hybrids",
+            "title": "Гибриды вампиров",
             "children": []
           }
         ]
       },
       {
         "id": "the-cullen-coven",
-        "title": "The Cullen Coven",
+        "title": "Клан Калленов",
         "children": [
           {
             "id": "carlisle-cullen",
-            "title": "Carlisle Cullen",
+            "title": "Карлайл Каллен",
             "children": []
           },
           {
             "id": "edward-anthony-masen-cullen",
-            "title": "Edward Anthony Masen Cullen",
+            "title": "Эдвард Энтони Мейсен Каллен",
             "children": []
           },
           {
             "id": "esme-anne-platt-evenson-cullen",
-            "title": "Esme Anne Platt Evenson Cullen",
+            "title": "Эсме Энн Платт Эвенсон Каллен",
             "children": []
           },
           {
             "id": "rosalie-lillian-hale",
-            "title": "Rosalie Lillian Hale",
+            "title": "Розали Лилиан Хейл",
             "children": []
           },
           {
             "id": "emmett-mccarty-cullen",
-            "title": "Emmett McCarty Cullen",
+            "title": "Эмметт Маккарти Каллен",
             "children": []
           },
           {
             "id": "alice-cullen",
-            "title": "Alice Cullen",
+            "title": "Элис Каллен",
             "children": []
           },
           {
             "id": "jasper-whitlock-hale",
-            "title": "Jasper Whitlock Hale",
+            "title": "Джаспер Уитлок Хейл",
             "children": []
           },
           {
             "id": "bella-cullen",
-            "title": "Bella Cullen",
+            "title": "Белла Каллен",
             "children": []
           },
           {
             "id": "renesmee-carlie-cullen",
-            "title": "Renesmee Carlie Cullen",
+            "title": "Ренесми Карли Каллен",
             "children": []
           },
           {
             "id": "the-cullen-home",
-            "title": "The Cullen Home",
+            "title": "Дом Калленов",
             "children": []
           }
         ]
       },
       {
         "id": "the-volturi-coven",
-        "title": "The Volturi Coven",
+        "title": "Клан Вольтури",
         "children": [
           {
             "id": "aro",
-            "title": "Aro",
+            "title": "Аро",
             "children": []
           },
           {
             "id": "caius",
-            "title": "Caius",
+            "title": "Кай",
             "children": []
           },
           {
             "id": "marcus",
-            "title": "Marcus",
+            "title": "Марк",
             "children": []
           },
           {
             "id": "other-members-of-the-volturi-coven",
-            "title": "Other Members Of The Volturi Coven",
+            "title": "Другие члены клана Вольтури",
             "children": []
           },
           {
             "id": "the-volturi-guard",
-            "title": "The Volturi Guard",
+            "title": "Стража Вольтури",
             "children": [
               {
                 "id": "alec",
-                "title": "Alec",
+                "title": "Алек",
                 "children": []
               },
               {
                 "id": "chelsea",
-                "title": "Chelsea",
+                "title": "Челси",
                 "children": []
               },
               {
                 "id": "demetri",
-                "title": "Demetri",
+                "title": "Деметрий",
                 "children": []
               },
               {
                 "id": "felix",
-                "title": "Felix",
+                "title": "Феликс",
                 "children": []
               },
               {
                 "id": "heidi",
-                "title": "Heidi",
+                "title": "Хайди",
                 "children": []
               },
               {
                 "id": "jane",
-                "title": "Jane",
+                "title": "Джейн",
                 "children": []
               },
               {
                 "id": "renata",
-                "title": "Renata",
+                "title": "Рената",
                 "children": []
               }
             ]
           },
           {
             "id": "other-members-of-the-volturi-guard",
-            "title": "Other Members Of The Volturi Guard",
+            "title": "Другие члены стражи Вольтури",
             "children": []
           },
           {
             "id": "others-who-serve-the-volturi",
-            "title": "Others Who Serve The Volturi",
+            "title": "Другие, кто служит Вольтури",
             "children": []
           },
           {
             "id": "the-volturi-lair",
-            "title": "The Volturi Lair",
+            "title": "Логово Вольтури",
             "children": []
           }
         ]
       },
       {
         "id": "the-amazon-coven",
-        "title": "The Amazon Coven",
+        "title": "Амазонский клан",
         "children": [
           {
             "id": "kachiri",
-            "title": "Kachiri",
+            "title": "Качири",
             "children": []
           },
           {
             "id": "senna",
-            "title": "Senna",
+            "title": "Сенна",
             "children": []
           },
           {
             "id": "zafrina",
-            "title": "Zafrina",
+            "title": "Зафрина",
             "children": []
           }
         ]
       },
       {
         "id": "the-denali-coven",
-        "title": "The Denali Coven",
+        "title": "Клан Денали",
         "children": [
           {
             "id": "carmen",
-            "title": "Carmen",
+            "title": "Кармен",
             "children": []
           },
           {
             "id": "eleazar",
-            "title": "Eleazar",
+            "title": "Элеазар",
             "children": []
           },
           {
             "id": "garrett",
-            "title": "Garrett",
+            "title": "Гарретт",
             "children": []
           },
           {
             "id": "irina",
-            "title": "Irina",
+            "title": "Ирина",
             "children": []
           },
           {
             "id": "katrina",
-            "title": "Katrina",
+            "title": "Катрина",
             "children": []
           },
           {
             "id": "tanya",
-            "title": "Tanya",
+            "title": "Таня",
             "children": []
           },
           {
             "id": "other-members-of-the-denali-coven",
-            "title": "Other Members Of The Denali Coven",
+            "title": "Другие члены клана Денали",
             "children": []
           }
         ]
       },
       {
         "id": "the-egyptian-coven",
-        "title": "The Egyptian Coven",
+        "title": "Египетский клан",
         "children": [
           {
             "id": "amun",
-            "title": "Amun",
+            "title": "Амун",
             "children": []
           },
           {
             "id": "benjamin",
-            "title": "Benjamin",
+            "title": "Бенджамин",
             "children": []
           },
           {
             "id": "kebi",
-            "title": "Kebi",
+            "title": "Кеби",
             "children": []
           },
           {
             "id": "tia",
-            "title": "Tia",
+            "title": "Тиа",
             "children": []
           }
         ]
       },
       {
         "id": "the-irish-coven",
-        "title": "The Irish Coven",
+        "title": "Ирландский клан",
         "children": [
           {
             "id": "liam",
-            "title": "Liam",
+            "title": "Лиам",
             "children": []
           },
           {
             "id": "maggie",
-            "title": "Maggie",
+            "title": "Мэгги",
             "children": []
           },
           {
             "id": "siobhan",
-            "title": "Siobhan",
+            "title": "Шивон",
             "children": []
           }
         ]
       },
       {
         "id": "jamess-coven",
-        "title": "James‘s Coven",
+        "title": "Клан Джеймса",
         "children": [
           {
             "id": "james",
-            "title": "James",
+            "title": "Джеймс",
             "children": []
           },
           {
             "id": "laurent",
-            "title": "Laurent",
+            "title": "Лоран",
             "children": []
           },
           {
             "id": "victoria",
-            "title": "Victoria",
+            "title": "Виктория",
             "children": []
           }
         ]
       },
       {
         "id": "the-mexican-coven",
-        "title": "The Mexican Coven",
+        "title": "Мексиканский клан",
         "children": [
           {
             "id": "lucy",
-            "title": "Lucy",
+            "title": "Люси",
             "children": []
           },
           {
             "id": "maria",
-            "title": "Maria",
+            "title": "Мария",
             "children": []
           },
           {
             "id": "nettie",
-            "title": "Nettie",
+            "title": "Нетти",
             "children": []
           }
         ]
       },
       {
         "id": "rileys-coven",
-        "title": "Riley‘s Coven",
+        "title": "Клан Райли",
         "children": [
           {
             "id": "riley-biers",
-            "title": "Riley Biers",
+            "title": "Райли Бирс",
             "children": []
           },
           {
             "id": "diego",
-            "title": "Diego",
+            "title": "Диего",
             "children": []
           },
           {
             "id": "fred",
-            "title": "Fred",
+            "title": "Фред",
             "children": []
           },
           {
             "id": "raoul",
-            "title": "Raoul",
+            "title": "Рауль",
             "children": []
           },
           {
             "id": "bree-tanner",
-            "title": "Bree Tanner",
+            "title": "Бри Таннер",
             "children": []
           },
           {
             "id": "others-members-of-rileys-coven",
-            "title": "Others Members Of Riley‘s Coven",
+            "title": "Другие члены клана Райли",
             "children": []
           }
         ]
       },
       {
         "id": "the-romanian-coven",
-        "title": "The Romanian Coven",
+        "title": "Румынский клан",
         "children": [
           {
             "id": "stefan",
-            "title": "Stefan",
+            "title": "Стефан",
             "children": []
           },
           {
             "id": "vladimir",
-            "title": "Vladimir",
+            "title": "Владимир",
             "children": []
           }
         ]
       },
       {
         "id": "the-nomads",
-        "title": "The Nomads",
+        "title": "Кочевники",
         "children": [
           {
             "id": "alistair",
-            "title": "Alistair",
+            "title": "Алистер",
             "children": []
           },
           {
             "id": "charles",
-            "title": "Charles",
+            "title": "Чарльз",
             "children": []
           },
           {
             "id": "charlotte",
-            "title": "Charlotte",
+            "title": "Шарлотта",
             "children": []
           },
           {
             "id": "makenna",
-            "title": "Makenna",
+            "title": "Макенна",
             "children": []
           },
           {
             "id": "peter",
-            "title": "Peter",
+            "title": "Питер",
             "children": []
           },
           {
             "id": "other-nomads",
-            "title": "Other Nomads",
+            "title": "Другие кочевники",
             "children": []
           }
         ]
       },
       {
         "id": "joham-and-the-vampire-hybrids",
-        "title": "Joham and the Vampire Hybrids",
+        "title": "Джохам и гибриды вампиров",
         "children": [
           {
             "id": "huilen",
-            "title": "Huilen",
+            "title": "Уилен",
             "children": []
           },
           {
             "id": "joham",
-            "title": "Joham",
+            "title": "Джохам",
             "children": []
           },
           {
             "id": "nahuel",
-            "title": "Nahuel",
+            "title": "Науэль",
             "children": []
           }
         ]
@@ -548,138 +548,138 @@ window.BOOK_TOC = [
   },
   {
     "id": "werewolves",
-    "title": "Werewolves",
+    "title": "Оборотни",
     "children": [
       {
         "id": "the-children-of-the-moon",
-        "title": "The Children of the Moon",
+        "title": "Дети Луны",
         "children": []
       },
       {
         "id": "the-quileute-werewolves",
-        "title": "The Quileute Werewolves",
+        "title": "Оборотни-квилеты",
         "children": [
           {
             "id": "inheritance",
-            "title": "Inheritance",
+            "title": "Наследование",
             "children": []
           },
           {
             "id": "physical-characteristics-2",
-            "title": "Physical Characteristics",
+            "title": "Физические характеристики",
             "children": []
           },
           {
             "id": "abilities",
-            "title": "Abilities",
+            "title": "Способности",
             "children": []
           },
           {
             "id": "lifestyle-and-behavior",
-            "title": "Lifestyle And Behavior",
+            "title": "Образ жизни и поведение",
             "children": []
           },
           {
             "id": "ancient-quileute-history",
-            "title": "Ancient Quileute History",
+            "title": "Древняя история квилетов",
             "children": []
           },
           {
             "id": "history-with-the-cullens",
-            "title": "History With The Cullens",
+            "title": "История отношений с Калленами",
             "children": []
           }
         ]
       },
       {
         "id": "the-black-pack",
-        "title": "The Black Pack",
+        "title": "Стая Джейкоба",
         "children": [
           {
             "id": "jacob-black",
-            "title": "Jacob Black",
+            "title": "Джейкоб Блэк",
             "children": []
           },
           {
             "id": "leah-clearwater",
-            "title": "Leah Clearwater",
+            "title": "Ли Клируотер",
             "children": []
           },
           {
             "id": "embry-call",
-            "title": "Embry Call",
+            "title": "Эмбри Колл",
             "children": []
           },
           {
             "id": "seth-clearwater",
-            "title": "Seth Clearwater",
+            "title": "Сет Клируотер",
             "children": []
           },
           {
             "id": "quil-ateara-v",
-            "title": "Quil Ateara V",
+            "title": "Квил Атеара V",
             "children": []
           }
         ]
       },
       {
         "id": "the-uley-pack",
-        "title": "The Uley Pack",
+        "title": "Стая Сэма",
         "children": [
           {
             "id": "sam-uley",
-            "title": "Sam Uley",
+            "title": "Сэм Улей",
             "children": []
           },
           {
             "id": "jared-cameron",
-            "title": "Jared Cameron",
+            "title": "Джаред Кэмерон",
             "children": []
           },
           {
             "id": "paul-lahote",
-            "title": "Paul Lahote",
+            "title": "Пол Лэйхот",
             "children": []
           },
           {
             "id": "brady-fuller",
-            "title": "Brady Fuller",
+            "title": "Брэди Фуллер",
             "children": []
           },
           {
             "id": "collin-littlesea",
-            "title": "Collin Littlesea",
+            "title": "Коллин Литлси",
             "children": []
           }
         ]
       },
       {
         "id": "the-tribe",
-        "title": "The Tribe",
+        "title": "Племя",
         "children": [
           {
             "id": "billy-black",
-            "title": "Billy Black",
+            "title": "Билли Блэк",
             "children": []
           },
           {
             "id": "quil-ateara-iii",
-            "title": "Quil Ateara III",
+            "title": "Квил Атеара III",
             "children": []
           },
           {
             "id": "sue-uley-clearwater",
-            "title": "Sue Uley Clearwater",
+            "title": "Сью Улей Клируотер",
             "children": []
           },
           {
             "id": "emily-young",
-            "title": "Emily Young",
+            "title": "Эмили Янг",
             "children": []
           },
           {
             "id": "other-tribe-members",
-            "title": "Other Tribe Members",
+            "title": "Другие члены племени",
             "children": []
           }
         ]
@@ -688,700 +688,700 @@ window.BOOK_TOC = [
   },
   {
     "id": "humans-of-forks-and-beyond",
-    "title": "Humans of Forks and Beyond",
+    "title": "Люди Форкса и окрестностей",
     "children": [
       {
         "id": "family-and-friends-of-bella",
-        "title": "Family and Friends of Bella",
+        "title": "Семья и друзья Беллы",
         "children": [
           {
             "id": "charlie-swan",
-            "title": "Charlie Swan",
+            "title": "Чарли Свон",
             "children": []
           },
           {
             "id": "ren-e-higginbotham-dwyer",
-            "title": "Renée Higginbotham Dwyer",
+            "title": "Рене Хиггинботэм Дуайер",
             "children": []
           },
           {
             "id": "angela-weber",
-            "title": "Angela Weber",
+            "title": "Анджела Вебер",
             "children": []
           },
           {
             "id": "mike-newton",
-            "title": "Mike Newton",
+            "title": "Майк Ньютон",
             "children": []
           },
           {
             "id": "jessica-stanley",
-            "title": "Jessica Stanley",
+            "title": "Джессика Стэнли",
             "children": []
           },
           {
             "id": "ben-cheney",
-            "title": "Ben Cheney",
+            "title": "Бен Чейни",
             "children": []
           },
           {
             "id": "tyler-crowley",
-            "title": "Tyler Crowley",
+            "title": "Тайлер Кроули",
             "children": []
           },
           {
             "id": "lauren-mallory",
-            "title": "Lauren Mallory",
+            "title": "Лорен Мэллори",
             "children": []
           },
           {
             "id": "eric-yorkie",
-            "title": "Eric Yorkie",
+            "title": "Эрик Йорки",
             "children": []
           }
         ]
       },
       {
         "id": "teachers-at-forks-high-school",
-        "title": "Teachers at Forks High School",
+        "title": "Учителя школы Форкса",
         "children": []
       },
       {
         "id": "other-students-at-forks-high-school",
-        "title": "Other Students at Forks High School",
+        "title": "Другие ученики школы Форкса",
         "children": []
       },
       {
         "id": "other-residents-of-forks",
-        "title": "Other Residents of Forks",
+        "title": "Другие жители Форкса",
         "children": []
       },
       {
         "id": "residents-of-seattle",
-        "title": "Residents of Seattle",
+        "title": "Жители Сиэтла",
         "children": []
       },
       {
         "id": "residents-of-brazil",
-        "title": "Residents of Brazil",
+        "title": "Жители Бразилии",
         "children": []
       }
     ]
   },
   {
     "id": "timeline",
-    "title": "Timeline",
+    "title": "Хронология",
     "children": []
   },
   {
     "id": "chapter-by-chapter-guide",
-    "title": "Chapter-by-Chapter Guide",
+    "title": "Путеводитель по главам",
     "children": [
       {
         "id": "twilight",
-        "title": "Twilight",
+        "title": "Сумерки",
         "children": [
           {
             "id": "chapter-1",
-            "title": "Chapter 1",
+            "title": "Глава 1",
             "children": []
           },
           {
             "id": "chapter-2",
-            "title": "Chapter 2",
+            "title": "Глава 2",
             "children": []
           },
           {
             "id": "chapter-3",
-            "title": "Chapter 3",
+            "title": "Глава 3",
             "children": []
           },
           {
             "id": "chapter-4",
-            "title": "Chapter 4",
+            "title": "Глава 4",
             "children": []
           },
           {
             "id": "chapter-5",
-            "title": "Chapter 5",
+            "title": "Глава 5",
             "children": []
           },
           {
             "id": "chapter-6",
-            "title": "Chapter 6",
+            "title": "Глава 6",
             "children": []
           },
           {
             "id": "chapter-7",
-            "title": "Chapter 7",
+            "title": "Глава 7",
             "children": []
           },
           {
             "id": "chapter-8",
-            "title": "Chapter 8",
+            "title": "Глава 8",
             "children": []
           },
           {
             "id": "chapter-9",
-            "title": "Chapter 9",
+            "title": "Глава 9",
             "children": []
           },
           {
             "id": "chapter-10",
-            "title": "Chapter 10",
+            "title": "Глава 10",
             "children": []
           },
           {
             "id": "chapter-11",
-            "title": "Chapter 11",
+            "title": "Глава 11",
             "children": []
           },
           {
             "id": "chapter-12",
-            "title": "Chapter 12",
+            "title": "Глава 12",
             "children": []
           },
           {
             "id": "chapter-13",
-            "title": "Chapter 13",
+            "title": "Глава 13",
             "children": []
           },
           {
             "id": "chapter-14",
-            "title": "Chapter 14",
+            "title": "Глава 14",
             "children": []
           },
           {
             "id": "chapter-15",
-            "title": "Chapter 15",
+            "title": "Глава 15",
             "children": []
           },
           {
             "id": "chapter-16",
-            "title": "Chapter 16",
+            "title": "Глава 16",
             "children": []
           },
           {
             "id": "chapter-17",
-            "title": "Chapter 17",
+            "title": "Глава 17",
             "children": []
           },
           {
             "id": "chapter-18",
-            "title": "Chapter 18",
+            "title": "Глава 18",
             "children": []
           },
           {
             "id": "chapter-19",
-            "title": "Chapter 19",
+            "title": "Глава 19",
             "children": []
           },
           {
             "id": "chapter-20",
-            "title": "Chapter 20",
+            "title": "Глава 20",
             "children": []
           },
           {
             "id": "chapter-21",
-            "title": "Chapter 21",
+            "title": "Глава 21",
             "children": []
           },
           {
             "id": "chapter-22",
-            "title": "Chapter 22",
+            "title": "Глава 22",
             "children": []
           },
           {
             "id": "chapter-23",
-            "title": "Chapter 23",
+            "title": "Глава 23",
             "children": []
           },
           {
             "id": "chapter-24",
-            "title": "Chapter 24",
+            "title": "Глава 24",
             "children": []
           },
           {
             "id": "epilogue",
-            "title": "Epilogue",
+            "title": "Эпилог",
             "children": []
           }
         ]
       },
       {
         "id": "new-moon",
-        "title": "New Moon",
+        "title": "Новолуние",
         "children": [
           {
             "id": "chapter-1-2",
-            "title": "Chapter 1",
+            "title": "Глава 1",
             "children": []
           },
           {
             "id": "chapter-2-2",
-            "title": "Chapter 2",
+            "title": "Глава 2",
             "children": []
           },
           {
             "id": "chapter-3-2",
-            "title": "Chapter 3",
+            "title": "Глава 3",
             "children": []
           },
           {
             "id": "chapter-4-2",
-            "title": "Chapter 4",
+            "title": "Глава 4",
             "children": []
           },
           {
             "id": "chapter-5-2",
-            "title": "Chapter 5",
+            "title": "Глава 5",
             "children": []
           },
           {
             "id": "chapter-6-2",
-            "title": "Chapter 6",
+            "title": "Глава 6",
             "children": []
           },
           {
             "id": "chapter-7-2",
-            "title": "Chapter 7",
+            "title": "Глава 7",
             "children": []
           },
           {
             "id": "chapter-8-2",
-            "title": "Chapter 8",
+            "title": "Глава 8",
             "children": []
           },
           {
             "id": "chapter-9-2",
-            "title": "Chapter 9",
+            "title": "Глава 9",
             "children": []
           },
           {
             "id": "chapter-10-2",
-            "title": "Chapter 10",
+            "title": "Глава 10",
             "children": []
           },
           {
             "id": "chapter-11-2",
-            "title": "Chapter 11",
+            "title": "Глава 11",
             "children": []
           },
           {
             "id": "chapter-12-2",
-            "title": "Chapter 12",
+            "title": "Глава 12",
             "children": []
           },
           {
             "id": "chapter-13-2",
-            "title": "Chapter 13",
+            "title": "Глава 13",
             "children": []
           },
           {
             "id": "chapter-14-2",
-            "title": "Chapter 14",
+            "title": "Глава 14",
             "children": []
           },
           {
             "id": "chapter-15-2",
-            "title": "Chapter 15",
+            "title": "Глава 15",
             "children": []
           },
           {
             "id": "chapter-16-2",
-            "title": "Chapter 16",
+            "title": "Глава 16",
             "children": []
           },
           {
             "id": "chapter-17-2",
-            "title": "Chapter 17",
+            "title": "Глава 17",
             "children": []
           },
           {
             "id": "chapter-18-2",
-            "title": "Chapter 18",
+            "title": "Глава 18",
             "children": []
           },
           {
             "id": "chapter-19-2",
-            "title": "Chapter 19",
+            "title": "Глава 19",
             "children": []
           },
           {
             "id": "chapter-20-2",
-            "title": "Chapter 20",
+            "title": "Глава 20",
             "children": []
           },
           {
             "id": "chapter-21-2",
-            "title": "Chapter 21",
+            "title": "Глава 21",
             "children": []
           },
           {
             "id": "chapter-22-2",
-            "title": "Chapter 22",
+            "title": "Глава 22",
             "children": []
           },
           {
             "id": "chapter-23-2",
-            "title": "Chapter 23",
+            "title": "Глава 23",
             "children": []
           },
           {
             "id": "chapter-24-2",
-            "title": "Chapter 24",
+            "title": "Глава 24",
             "children": []
           },
           {
             "id": "epilogue-2",
-            "title": "Epilogue",
+            "title": "Эпилог",
             "children": []
           }
         ]
       },
       {
         "id": "eclipse",
-        "title": "Eclipse",
+        "title": "Затмение",
         "children": [
           {
             "id": "chapter-1-3",
-            "title": "Chapter 1",
+            "title": "Глава 1",
             "children": []
           },
           {
             "id": "chapter-2-3",
-            "title": "Chapter 2",
+            "title": "Глава 2",
             "children": []
           },
           {
             "id": "chapter-3-3",
-            "title": "Chapter 3",
+            "title": "Глава 3",
             "children": []
           },
           {
             "id": "chapter-4-3",
-            "title": "Chapter 4",
+            "title": "Глава 4",
             "children": []
           },
           {
             "id": "chapter-5-3",
-            "title": "Chapter 5",
+            "title": "Глава 5",
             "children": []
           },
           {
             "id": "chapter-6-3",
-            "title": "Chapter 6",
+            "title": "Глава 6",
             "children": []
           },
           {
             "id": "chapter-7-3",
-            "title": "Chapter 7",
+            "title": "Глава 7",
             "children": []
           },
           {
             "id": "chapter-8-3",
-            "title": "Chapter 8",
+            "title": "Глава 8",
             "children": []
           },
           {
             "id": "chapter-9-3",
-            "title": "Chapter 9",
+            "title": "Глава 9",
             "children": []
           },
           {
             "id": "chapter-10-3",
-            "title": "Chapter 10",
+            "title": "Глава 10",
             "children": []
           },
           {
             "id": "chapter-11-3",
-            "title": "Chapter 11",
+            "title": "Глава 11",
             "children": []
           },
           {
             "id": "chapter-12-3",
-            "title": "Chapter 12",
+            "title": "Глава 12",
             "children": []
           },
           {
             "id": "chapter-13-3",
-            "title": "Chapter 13",
+            "title": "Глава 13",
             "children": []
           },
           {
             "id": "chapter-14-3",
-            "title": "Chapter 14",
+            "title": "Глава 14",
             "children": []
           },
           {
             "id": "chapter-15-3",
-            "title": "Chapter 15",
+            "title": "Глава 15",
             "children": []
           },
           {
             "id": "chapter-16-3",
-            "title": "Chapter 16",
+            "title": "Глава 16",
             "children": []
           },
           {
             "id": "chapter-17-3",
-            "title": "Chapter 17",
+            "title": "Глава 17",
             "children": []
           },
           {
             "id": "chapter-18-3",
-            "title": "Chapter 18",
+            "title": "Глава 18",
             "children": []
           },
           {
             "id": "chapter-19-3",
-            "title": "Chapter 19",
+            "title": "Глава 19",
             "children": []
           },
           {
             "id": "chapter-20-3",
-            "title": "Chapter 20",
+            "title": "Глава 20",
             "children": []
           },
           {
             "id": "chapter-21-3",
-            "title": "Chapter 21",
+            "title": "Глава 21",
             "children": []
           },
           {
             "id": "chapter-22-3",
-            "title": "Chapter 22",
+            "title": "Глава 22",
             "children": []
           },
           {
             "id": "chapter-23-3",
-            "title": "Chapter 23",
+            "title": "Глава 23",
             "children": []
           },
           {
             "id": "chapter-24-3",
-            "title": "Chapter 24",
+            "title": "Глава 24",
             "children": []
           },
           {
             "id": "chapter-25",
-            "title": "Chapter 25",
+            "title": "Глава 25",
             "children": []
           },
           {
             "id": "chapter-26",
-            "title": "Chapter 26",
+            "title": "Глава 26",
             "children": []
           },
           {
             "id": "chapter-27",
-            "title": "Chapter 27",
+            "title": "Глава 27",
             "children": []
           },
           {
             "id": "epilogue-3",
-            "title": "Epilogue",
+            "title": "Эпилог",
             "children": []
           }
         ]
       },
       {
         "id": "breaking-dawn",
-        "title": "Breaking Dawn",
+        "title": "Рассвет",
         "children": [
           {
             "id": "chapter-1-book-one-bella",
-            "title": "Chapter 1, Book One — Bella",
+            "title": "Глава 1, Книга первая — Белла",
             "children": []
           },
           {
             "id": "chapter-2-4",
-            "title": "Chapter 2",
+            "title": "Глава 2",
             "children": []
           },
           {
             "id": "chapter-3-4",
-            "title": "Chapter 3",
+            "title": "Глава 3",
             "children": []
           },
           {
             "id": "chapter-4-4",
-            "title": "Chapter 4",
+            "title": "Глава 4",
             "children": []
           },
           {
             "id": "chapter-5-4",
-            "title": "Chapter 5",
+            "title": "Глава 5",
             "children": []
           },
           {
             "id": "chapter-6-4",
-            "title": "Chapter 6",
+            "title": "Глава 6",
             "children": []
           },
           {
             "id": "chapter-7-4",
-            "title": "Chapter 7",
+            "title": "Глава 7",
             "children": []
           },
           {
             "id": "chapter-8-book-two-jacob",
-            "title": "Chapter 8, Book Two — Jacob",
+            "title": "Глава 8, Книга вторая — Джейкоб",
             "children": []
           },
           {
             "id": "chapter-9-4",
-            "title": "Chapter 9",
+            "title": "Глава 9",
             "children": []
           },
           {
             "id": "chapter-10-4",
-            "title": "Chapter 10",
+            "title": "Глава 10",
             "children": []
           },
           {
             "id": "chapter-11-4",
-            "title": "Chapter 11",
+            "title": "Глава 11",
             "children": []
           },
           {
             "id": "chapter-12-4",
-            "title": "Chapter 12",
+            "title": "Глава 12",
             "children": []
           },
           {
             "id": "chapter-13-4",
-            "title": "Chapter 13",
+            "title": "Глава 13",
             "children": []
           },
           {
             "id": "chapter-14-4",
-            "title": "Chapter 14",
+            "title": "Глава 14",
             "children": []
           },
           {
             "id": "chapter-15-4",
-            "title": "Chapter 15",
+            "title": "Глава 15",
             "children": []
           },
           {
             "id": "chapter-16-4",
-            "title": "Chapter 16",
+            "title": "Глава 16",
             "children": []
           },
           {
             "id": "chapter-17-4",
-            "title": "Chapter 17",
+            "title": "Глава 17",
             "children": []
           },
           {
             "id": "chapter-18-4",
-            "title": "Chapter 18",
+            "title": "Глава 18",
             "children": []
           },
           {
             "id": "chapter-19-book-three-bella",
-            "title": "Chapter 19, Book Three — Bella",
+            "title": "Глава 19, Книга третья — Белла",
             "children": []
           },
           {
             "id": "chapter-20-4",
-            "title": "Chapter 20",
+            "title": "Глава 20",
             "children": []
           },
           {
             "id": "chapter-21-4",
-            "title": "Chapter 21",
+            "title": "Глава 21",
             "children": []
           },
           {
             "id": "chapter-22-4",
-            "title": "Chapter 22",
+            "title": "Глава 22",
             "children": []
           },
           {
             "id": "chapter-23-4",
-            "title": "Chapter 23",
+            "title": "Глава 23",
             "children": []
           },
           {
             "id": "chapter-24-4",
-            "title": "Chapter 24",
+            "title": "Глава 24",
             "children": []
           },
           {
             "id": "chapter-25-2",
-            "title": "Chapter 25",
+            "title": "Глава 25",
             "children": []
           },
           {
             "id": "chapter-26-2",
-            "title": "Chapter 26",
+            "title": "Глава 26",
             "children": []
           },
           {
             "id": "chapter-27-2",
-            "title": "Chapter 27",
+            "title": "Глава 27",
             "children": []
           },
           {
             "id": "chapter-28",
-            "title": "Chapter 28",
+            "title": "Глава 28",
             "children": []
           },
           {
             "id": "chapter-29",
-            "title": "Chapter 29",
+            "title": "Глава 29",
             "children": []
           },
           {
             "id": "chapter-30",
-            "title": "Chapter 30",
+            "title": "Глава 30",
             "children": []
           },
           {
             "id": "chapter-31",
-            "title": "Chapter 31",
+            "title": "Глава 31",
             "children": []
           },
           {
             "id": "chapter-32",
-            "title": "Chapter 32",
+            "title": "Глава 32",
             "children": []
           },
           {
             "id": "chapter-33",
-            "title": "Chapter 33",
+            "title": "Глава 33",
             "children": []
           },
           {
             "id": "chapter-34",
-            "title": "Chapter 34",
+            "title": "Глава 34",
             "children": []
           },
           {
             "id": "chapter-35",
-            "title": "Chapter 35",
+            "title": "Глава 35",
             "children": []
           },
           {
             "id": "chapter-36",
-            "title": "Chapter 36",
+            "title": "Глава 36",
             "children": []
           },
           {
             "id": "chapter-37",
-            "title": "Chapter 37",
+            "title": "Глава 37",
             "children": []
           },
           {
             "id": "chapter-38",
-            "title": "Chapter 38",
+            "title": "Глава 38",
             "children": []
           },
           {
             "id": "chapter-39",
-            "title": "Chapter 39",
+            "title": "Глава 39",
             "children": []
           }
         ]
@@ -1390,351 +1390,351 @@ window.BOOK_TOC = [
   },
   {
     "id": "cars",
-    "title": "Cars",
+    "title": "Автомобили",
     "children": [
       {
         "id": "carlisle-mercedes-s55-amg",
-        "title": "Carlisle: Mercedes S55 AMG",
+        "title": "Карлайл: Mercedes S55 AMG",
         "children": []
       },
       {
         "id": "edward-volvo-s60r",
-        "title": "Edward: Volvo S60R",
+        "title": "Эдвард: Volvo S60R",
         "children": []
       },
       {
         "id": "edward-aston-martin-v12-vanquish",
-        "title": "Edward: Aston Martin V12 Vanquish",
+        "title": "Эдвард: Aston Martin V12 Vanquish",
         "children": []
       },
       {
         "id": "rosalie-bmw-m3-convertible",
-        "title": "Rosalie: BMW M3 Convertible",
+        "title": "Розали: BMW M3 Convertible",
         "children": []
       },
       {
         "id": "emmett-jeep-wrangler",
-        "title": "Emmett: Jeep Wrangler",
+        "title": "Эмметт: Jeep Wrangler",
         "children": []
       },
       {
         "id": "alice-porsche-911-turbo",
-        "title": "Alice: Porsche 911 Turbo",
+        "title": "Элис: Porsche 911 Turbo",
         "children": []
       },
       {
         "id": "jasper-ducati-848",
-        "title": "Jasper: Ducati 848",
+        "title": "Джаспер: Ducati 848",
         "children": []
       },
       {
         "id": "bella-chevrolet-pick-up-truck",
-        "title": "Bella: Chevrolet Pick-Up Truck",
+        "title": "Белла: Chevrolet Pick-Up Truck",
         "children": []
       },
       {
         "id": "bella-mercedes-guardian",
-        "title": "Bella: Mercedes Guardian",
+        "title": "Белла: Mercedes Guardian",
         "children": []
       },
       {
         "id": "bella-ferrari-f430",
-        "title": "Bella: Ferrari F430",
+        "title": "Белла: Ferrari F430",
         "children": []
       },
       {
         "id": "jacob-volkswagen-rabbit",
-        "title": "Jacob: Volkswagen Rabbit",
+        "title": "Джейкоб: Volkswagen Rabbit",
         "children": []
       },
       {
         "id": "jacob-and-bella-harley-sprint-honda-xl250",
-        "title": "Jacob and Bella: Harley Sprint/Honda XL250",
+        "title": "Джейкоб и Белла: Harley Sprint/Honda XL250",
         "children": []
       }
     ]
   },
   {
     "id": "the-twilight-saga-playlist",
-    "title": "The Twilight Saga Playlist",
+    "title": "Плейлист саги «Сумерки»",
     "children": [
       {
         "id": "twilight-2",
-        "title": "Twilight",
+        "title": "Сумерки",
         "children": []
       },
       {
         "id": "new-moon-2",
-        "title": "New Moon",
+        "title": "Новолуние",
         "children": []
       },
       {
         "id": "new-moon-alternates",
-        "title": "New Moon ALTERNATES",
+        "title": "Новолуние: альтернативные треки",
         "children": []
       },
       {
         "id": "eclipse-2",
-        "title": "Eclipse",
+        "title": "Затмение",
         "children": []
       },
       {
         "id": "breaking-dawn-book-one",
-        "title": "Breaking Dawn BOOK ONE",
+        "title": "Рассвет. Книга первая",
         "children": []
       },
       {
         "id": "breaking-dawn-book-two",
-        "title": "Breaking Dawn BOOK TWO",
+        "title": "Рассвет. Книга вторая",
         "children": []
       },
       {
         "id": "breaking-dawn-book-three",
-        "title": "Breaking Dawn BOOK THREE",
+        "title": "Рассвет. Книга третья",
         "children": []
       },
       {
         "id": "the-short-second-life-of-bree-tanner",
-        "title": "The Short Second Life of Bree Tanner",
+        "title": "Недолгая вторая жизнь Бри Таннер",
         "children": []
       }
     ]
   },
   {
     "id": "fan-art",
-    "title": "Fan Art",
+    "title": "Фан-арт",
     "children": [
       {
         "id": "the-cullens",
-        "title": "The Cullens",
+        "title": "Каллены",
         "children": []
       },
       {
         "id": "bella-and-edward",
-        "title": "Bella And Edward",
+        "title": "Белла и Эдвард",
         "children": []
       },
       {
         "id": "bella-swan",
-        "title": "Bella Swan",
+        "title": "Белла Свон",
         "children": []
       },
       {
         "id": "edward-cullen",
-        "title": "Edward Cullen",
+        "title": "Эдвард Каллен",
         "children": []
       },
       {
         "id": "young-jacob-black",
-        "title": "Young Jacob Black",
+        "title": "Юный Джейкоб Блэк",
         "children": []
       },
       {
         "id": "bella-x-jacob-eclipse",
-        "title": "BELLA x JACOB— ECLIPSE",
+        "title": "БЕЛЛА и ДЖЕЙКОБ — «Затмение»",
         "children": []
       },
       {
         "id": "jacob-and-bella-sunny-days",
-        "title": "Jacob And Bella — Sunny Days",
+        "title": "Джейкоб и Белла — Солнечные дни",
         "children": []
       },
       {
         "id": "bella-x-edward-twilight",
-        "title": "BELLA x EDWARD— TWILIGHT",
+        "title": "БЕЛЛА × ЭДВАРД — «Сумерки»",
         "children": []
       },
       {
         "id": "how-to-save-a-life-carlisle",
-        "title": "How To Save A Life (Carlisle)",
+        "title": "Как спасти жизнь (Карлайл)",
         "children": []
       },
       {
         "id": "esme-cullen",
-        "title": "Esme Cullen",
+        "title": "Эсме Каллен",
         "children": []
       },
       {
         "id": "rosalie",
-        "title": "Rosalie",
+        "title": "Розали",
         "children": []
       },
       {
         "id": "brute-force-emmett-cullen",
-        "title": "Brute Force (Emmett Cullen)",
+        "title": "Грубая сила (Эмметт Каллен)",
         "children": []
       },
       {
         "id": "jasper-whitlock",
-        "title": "Jasper Whitlock",
+        "title": "Джаспер Уитлок",
         "children": []
       },
       {
         "id": "alice-popish",
-        "title": "Alice Popish",
+        "title": "Элис Поппиш",
         "children": []
       },
       {
         "id": "the-upstairs-window-bella-edward-and-jacob",
-        "title": "The Upstairs Window (Bella, Edward, And Jacob)",
+        "title": "Окно наверху (Белла, Эдвард и Джейкоб)",
         "children": []
       },
       {
         "id": "headache-alice",
-        "title": "Headache (Alice)",
+        "title": "Головная боль (Элис)",
         "children": []
       }
     ]
   },
   {
     "id": "international-covers",
-    "title": "International Covers",
+    "title": "Международные обложки",
     "children": [
       {
         "id": "czech-republic",
-        "title": "Czech Republic",
+        "title": "Чехия",
         "children": []
       },
       {
         "id": "denmark",
-        "title": "Denmark",
+        "title": "Дания",
         "children": []
       },
       {
         "id": "france",
-        "title": "France",
+        "title": "Франция",
         "children": []
       },
       {
         "id": "germany",
-        "title": "Germany",
+        "title": "Германия",
         "children": []
       },
       {
         "id": "indonesia",
-        "title": "Indonesia",
+        "title": "Индонезия",
         "children": []
       },
       {
         "id": "japan",
-        "title": "Japan",
+        "title": "Япония",
         "children": []
       },
       {
         "id": "korea",
-        "title": "Korea",
+        "title": "Корея",
         "children": []
       },
       {
         "id": "russia",
-        "title": "Russia",
+        "title": "Россия",
         "children": []
       },
       {
         "id": "thailand",
-        "title": "Thailand",
+        "title": "Таиланд",
         "children": []
       }
     ]
   },
   {
     "id": "deleted-scenes",
-    "title": "Deleted Scenes",
+    "title": "Удалённые сцены",
     "children": [
       {
         "id": "badminton",
-        "title": "Badminton",
+        "title": "Бадминтон",
         "children": []
       },
       {
         "id": "emmett-and-the-bear",
-        "title": "Emmett And The Bear",
+        "title": "Эмметт и медведь",
         "children": []
       },
       {
         "id": "old-quil",
-        "title": "Old Quil",
+        "title": "Старый Квил",
         "children": []
       },
       {
         "id": "narcotics",
-        "title": "Narcotics",
+        "title": "Наркотики",
         "children": []
       }
     ]
   },
   {
     "id": "trivia-q-a",
-    "title": "Trivia & Q&A",
+    "title": "Интересные факты и вопросы-ответы",
     "children": [
       {
         "id": "what-do-the-covers-of-the-books-represent",
-        "title": "What Do The Covers Of The Books Represent?",
+        "title": "Что символизируют обложки книг?",
         "children": []
       },
       {
         "id": "when-edward-ate-the-pizza-in-twilight-what-happened-to-the-bit-of-food-he-swallowed",
-        "title": "When Edward Ate The Pizza In Twilight, What Happened To The Bit Of Food He Swallowed?",
+        "title": "Когда Эдвард съел пиццу в «Сумерках», что случилось с кусочком еды, который он проглотил?",
         "children": []
       },
       {
         "id": "was-edward-secretly-watching-bella-in-twilight-while-she-was-reading-jane-austen",
-        "title": "Was Edward Secretly Watching Bella In Twilight While She Was Reading Jane Austen?",
+        "title": "Тайно ли Эдвард наблюдал за Беллой в «Сумерках», пока она читала Джейн Остин?",
         "children": []
       },
       {
         "id": "why-was-bellas-window-so-easy-to-open-in-twilight",
-        "title": "Why Was Bella‘s Window So Easy To Open In Twilight?",
+        "title": "Почему окно Беллы так легко открывалось в «Сумерках»?",
         "children": []
       },
       {
         "id": "what-causes-edward-to-warn-bella-about-being-alone-in-the-woods-in-twilight",
-        "title": "What Causes Edward To Warn Bella About Being Alone In The Woods In Twilight?",
+        "title": "Что заставляет Эдварда предупреждать Беллу об опасности оставаться одной в лесу в «Сумерках»?",
         "children": []
       },
       {
         "id": "how-was-edward-able-to-drink-bellas-blood-at-the-end-of-twilight-and-not-infect-her-with-more-venom",
-        "title": "How Was Edward Able To Drink Bella‘s Blood At The End Of Twilight And Not Infect Her With More Venom?",
+        "title": "Как Эдвард смог выпить кровь Беллы в конце «Сумерек» и не заразить её новым ядом?",
         "children": []
       },
       {
         "id": "if-vampires-are-solid-like-granite-doesnt-that-mean-they-must-weigh-a-lot",
-        "title": "If Vampires Are Solid Like Granite, Doesn‘t That Mean They Must Weigh A Lot?",
+        "title": "Если вампиры твёрдые, как гранит, разве это не значит, что они должны много весить?",
         "children": []
       },
       {
         "id": "can-animals-be-turned-into-vampires",
-        "title": "Can Animals Be Turned Into Vampires?",
+        "title": "Можно ли превратить животных в вампиров?",
         "children": []
       },
       {
         "id": "how-is-edward-able-to-be-around-bella-when-she-has-her-monthly-cycle",
-        "title": "How Is Edward Able To Be Around Bella When She Has Her Monthly Cycle?",
+        "title": "Как Эдвард может находиться рядом с Беллой во время её месячных?",
         "children": []
       },
       {
         "id": "why-do-alices-and-jaspers-supernatural-powers-work-on-bella-but-edwards-aros-janes-alecs-chelseas-and-heidis-powers-dont-affect-her",
-        "title": "Why Do Alice‘s And Jasper‘s Supernatural Powers Work On Bella, But Edward‘s, Aro‘s, Jane‘s, Alec‘s, Chelsea‘s, And Heidi‘s Powers Don‘t Affect Her?",
+        "title": "Почему сверхъестественные способности Элис и Джаспера действуют на Беллу, а способности Эдварда, Аро, Джейн, Алека, Челси и Хайди на неё не влияют?",
         "children": []
       },
       {
         "id": "did-bella-really-hear-edwards-voice-in-new-moon-was-he-hiding-in-the-bushes-or-was-he-somehow-communicating-with-bella-telepathically",
-        "title": "Did Bella Really Hear Edward‘s Voice In New Moon? Was He Hiding In The Bushes, Or Was He Somehow Communicating With Bella Telepathically?",
+        "title": "Действительно ли Белла слышала голос Эдварда в «Новолунии»? Он прятался в кустах или каким-то образом общался с Беллой телепатически?",
         "children": []
       },
       {
         "id": "how-could-bella-fall-in-love-with-jacob-all-of-a-sudden-in-eclipse",
-        "title": "How Could Bella Fall In Love With Jacob All Of A Sudden In Eclipse?",
+        "title": "Как Белла могла внезапно влюбиться в Джейкоба в «Затмении»?",
         "children": []
       },
       {
         "id": "is-the-crystal-heart-that-edward-gives-bella-really-a-crystal",
-        "title": "Is The Crystal Heart That Edward Gives Bella Really A Crystal?",
+        "title": "Кристальное сердце, которое Эдвард дарит Белле, — действительно кристалл?",
         "children": []
       },
       {
         "id": "what-is-forever-dawn",
-        "title": "What Is Forever Dawn?",
+        "title": "Что такое «Вечный рассвет»?",
         "children": []
       }
     ]
