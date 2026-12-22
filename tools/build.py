@@ -1,6 +1,6 @@
 """Rebuild <lang>/data/book.js from the editable HTML chunks/prefaces.
 
-Run after translating any file in ru/chunks/, ru/prefaces/ or ru/toc.js:
+Run after translating any file in ru/chunks/ or ru/prefaces/, or editing structure.js:
     python tools/build.py
 
 The generated data/book.js is a plain JS bundle (no fetch/XHR required), so
@@ -13,7 +13,7 @@ import sys
 sys.stdout.reconfigure(encoding='utf-8')
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STRUCTURE = os.path.join(ROOT, 'source', 'structure.json')
+STRUCTURE = os.path.join(ROOT, 'structure.js')
 
 
 def read(path):
@@ -27,34 +27,40 @@ def write(path, content):
         f.write(content)
 
 
-def flatten(node, out, order):
-    out.append(node)
-    order.append(node['id'])
-    for c in node['children']:
-        flatten(c, out, order)
+def load_structure():
+    raw = read(STRUCTURE)
+    prefix, js = raw.split('=', 1)
+    assert prefix.strip() == 'window.BOOK_STRUCTURE', f'unexpected structure prefix: {prefix!r}'
+    return json.loads(js.strip().rstrip(';'))
 
 
-tree = json.loads(read(STRUCTURE))
+def walk(node, out):
+    if node['id'] != 'index':
+        out.append(node)
+    for c in node.get('children', []):
+        walk(c, out)
+
+
+def filename(i, nid):
+    return f'{i:03d}-{nid}.html'
+
+
+tree = load_structure()
 nodes = []
-order = []
-flatten(tree, nodes, order)
+walk(tree, nodes)
 
 for lang in ('en', 'ru'):
-    data = {}
+    data = {'index': ''}
     missing = []
-    for node in nodes:
+    for i, node in enumerate(nodes, 1):
         nid = node['id']
-        if nid == 'index':
-            data[nid] = ''
-            continue
-        subdir = 'prefaces' if node['children'] else 'chunks'
-        path = os.path.join(ROOT, lang, subdir, nid + '.html')
+        subdir = 'prefaces' if node.get('children') else 'chunks'
+        path = os.path.join(ROOT, lang, subdir, filename(i, nid))
         if not os.path.exists(path):
             missing.append(path)
             continue
-        html = read(path).replace('src="../images/', 'src="images/')
-        html = html.replace('xlink:href="../images/', 'xlink:href="images/')
-        data[nid] = html
+        # Keep ../images/ paths: pages live in en/ and ru/, shared images are at repo root /images
+        data[nid] = read(path)
     assert not missing, f'missing files in {lang}: {missing[:5]}'
     # Escape '<' so an accidental '</script>' inside prose can never break the bundle.
     bundle = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
