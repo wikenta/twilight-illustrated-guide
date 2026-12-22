@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сумерки. Официальное иллюстрированное руководство</title>
+<link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+<div class="app" id="app">
+  <aside class="sidebar" id="sidebar" aria-label="Содержание">
+    <div class="sidebar-header">
+      <div class="brand">Сумерки<small>Официальное иллюстрированное руководство</small></div>
+      <button class="icon-btn" id="close-sidebar" type="button" title="Скрыть содержание" aria-label="Скрыть содержание">✕</button>
+    </div>
+    <div class="sidebar-tools">
+      <input type="search" id="toc-search" placeholder="Поиск по содержанию…" autocomplete="off" aria-label="Поиск по содержанию">
+    </div>
+    <nav class="toc" id="toc"></nav>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="toggle-sidebar" type="button" title="Показать содержание" aria-label="Показать содержание">☰</button>
+      <nav class="breadcrumbs" id="breadcrumbs" aria-label="Навигационная цепочка"></nav>
+      <div class="topbar-actions">
+        <button class="text-btn" id="btn-expand" type="button">Раскрыть всё</button>
+        <button class="text-btn" id="btn-collapse" type="button">Свернуть всё</button>
+      </div>
+    </header>
+    <main class="content" id="content" tabindex="-1"></main>
+    <footer class="pager" id="pager"></footer>
+  </div>
+</div>
+<div class="overlay" id="overlay"></div>
+<script src="toc.js"></script>
+<script src="data/book.js"></script>
+<script src="viewer.js"></script>
+</body>
+</html>
