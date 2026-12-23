@@ -37,7 +37,7 @@ body {
   text-transform: uppercase;
 }
 
-.content .section-title {
+.content .block-title {
   margin: 2em 0 0.8em;
   text-indent: 0; /* Убираем красную строку, унаследованную от p */
   font-family: Georgia, 'Times New Roman', serif;
@@ -50,7 +50,7 @@ body {
 }
 
 /* Если подзаголовок идёт самым первым элементом в открытом кусочке */
-.content .section-title:first-child {
+.content .block-title:first-child {
   margin-top: 0;
 }
 
