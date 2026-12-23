@@ -37,21 +37,43 @@ body {
   text-transform: uppercase;
 }
 
+/* Заголовок маленькой странички (кусочка) */
+.content .part-title {
+  margin: 2.6em 0 1em;
+  text-indent: 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 1.38em;
+  font-weight: bold;
+  line-height: 1.25;
+  color: #2b2229; /* Тёмный базовый цвет заголовков (как у ваших h1–h6) */
+  border-bottom: 2px solid #7b4a62; /* Плотная акцентная линия, отбивающая новую страничку в общем потоке */
+  padding-bottom: 0.35em;
+}
+
+/* Подзаголовок внутри маленькой странички */
 .content .block-title {
-  margin: 2em 0 0.8em;
-  text-indent: 0; /* Убираем красную строку, унаследованную от p */
+  margin: 1.8em 0 0.7em;
+  text-indent: 0;
   font-family: Georgia, 'Times New Roman', serif;
   font-size: 1.05em;
   font-weight: bold;
-  letter-spacing: 0.06em; /* Лёгкая разрядка для заголовков капсом */
-  color: #5b3b4c; /* Приглушённый сливовый акцент в тон интерфейса */
+  letter-spacing: 0.06em;
+  color: #5b3b4c; /* Приглушённый сливовый акцент */
   border-bottom: 1px solid #dfd8d0; /* Тонкая разделительная линия */
   padding-bottom: 0.3em;
 }
 
-/* Если подзаголовок идёт самым первым элементом в открытом кусочке */
-.content .block-title:first-child {
+/* Если заголовок или подзаголовок идёт первым в открытой по отдельности страничке */
+.content .part-title:first-child,
+.content .block-title:first-child,
+.content .doc-part > .part-title:first-child,
+.content .doc-part > .block-title:first-child {
   margin-top: 0;
+}
+
+/* Убираем лишний верхний отступ, если подзаголовок идёт сразу после заголовка странички */
+.content .part-title + .block-title {
+  margin-top: 1em;
 }
 
 /*Цитаты*/
