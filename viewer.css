@@ -72,7 +72,7 @@ img {
 
 /* Автоматическое тире перед автором */
 /*.content figcaption::before {
-  content: '— ';
+  content: ' — ';
 }*/
 
 .z {

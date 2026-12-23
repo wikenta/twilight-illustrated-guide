@@ -2446,7 +2446,7 @@ window.BOOK_STRUCTURE = {
         {
           "id": "bella-x-jacob-eclipse",
           "title": {
-            "en": "BELLA x JACOB— ECLIPSE",
+            "en": "BELLA x JACOB — ECLIPSE",
             "ru": "БЕЛЛА и ДЖЕЙКОБ — «Затмение»"
           },
           "children": []
@@ -2462,7 +2462,7 @@ window.BOOK_STRUCTURE = {
         {
           "id": "bella-x-edward-twilight",
           "title": {
-            "en": "BELLA x EDWARD— TWILIGHT",
+            "en": "BELLA x EDWARD — TWILIGHT",
             "ru": "БЕЛЛА × ЭДВАРД — «Сумерки»"
           },
           "children": []
