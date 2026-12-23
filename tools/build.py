@@ -1,69 +1,99 @@
-"""Rebuild <lang>/data/book.js from the editable HTML chunks/prefaces.
+"""Rebuild <lang>/data/book.js from editable HTML chunks and prefaces.
 
-Run after translating any file in ru/chunks/ or ru/prefaces/, or editing structure.js:
+Usage:
     python tools/build.py
 
-The generated data/book.js is a plain JS bundle (no fetch/XHR required), so
-en/index.html and ru/index.html work both from file:// and over HTTP.
+English ('en') acts as the single source of truth. If a chunk or preface is
+missing in any target language (e.g., 'ru'), the English version is used as a
+fallback. The output is a standalone JS bundle that works both via file://
+and HTTP.
 """
 import json
-import os
 import sys
+from pathlib import Path
 
 sys.stdout.reconfigure(encoding='utf-8')
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-STRUCTURE = os.path.join(ROOT, 'structure.js')
+# Конфигурация проекта
+ROOT = Path(__file__).resolve().parent.parent
+STRUCTURE_FILE = ROOT / 'structure.js'
+
+SOURCE_LANG = 'en'
+TARGET_LANGS = ['ru']  # Новые языки достаточно просто добавить в этот список
 
 
-def read(path):
-    with open(path, encoding='utf-8') as f:
-        return f.read()
+def load_structure() -> dict:
+    """Читает structure.js и извлекает JSON-дерево оглавления."""
+    raw = STRUCTURE_FILE.read_text(encoding='utf-8')
+    prefix, js_payload = raw.split('=', 1)
+    assert prefix.strip() == 'window.BOOK_STRUCTURE', f'Unexpected prefix: {prefix!r}'
+    return json.loads(js_payload.strip().rstrip(';'))
 
 
-def write(path, content):
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(content)
-
-
-def load_structure():
-    raw = read(STRUCTURE)
-    prefix, js = raw.split('=', 1)
-    assert prefix.strip() == 'window.BOOK_STRUCTURE', f'unexpected structure prefix: {prefix!r}'
-    return json.loads(js.strip().rstrip(';'))
-
-
-def walk(node, out):
+def flatten_nodes(node: dict) -> list[dict]:
+    """Превращает вложенное дерево разделов в плоский список."""
+    nodes = []
     if node['id'] != 'index':
-        out.append(node)
-    for c in node.get('children', []):
-        walk(c, out)
+        nodes.append(node)
+    for child in node.get('children', []):
+        nodes.extend(flatten_nodes(child))
+    return nodes
 
 
-def filename(i, nid):
-    return f'{i:03d}-{nid}.html'
+def get_relative_chunk_path(index: int, node: dict) -> Path:
+    """Определяет относительный путь до HTML-файла (prefaces или chunks)."""
+    subdir = 'prefaces' if node.get('children') else 'chunks'
+    filename = f'{index:03d}-{node["id"]}.html'
+    return Path(subdir) / filename
 
 
-tree = load_structure()
-nodes = []
-walk(tree, nodes)
-
-for lang in ('en', 'ru'):
+def build_language_bundle(lang: str, nodes: list[dict]) -> None:
+    """Собирает data/book.js для конкретного языка с фолбэком на SOURCE_LANG."""
     data = {'index': ''}
-    missing = []
-    for i, node in enumerate(nodes, 1):
-        nid = node['id']
-        subdir = 'prefaces' if node.get('children') else 'chunks'
-        path = os.path.join(ROOT, lang, subdir, filename(i, nid))
-        if not os.path.exists(path):
-            missing.append(path)
-            continue
-        # Keep ../images/ paths: pages live in en/ and ru/, shared images are at repo root /images
-        data[nid] = read(path)
-    assert not missing, f'missing files in {lang}: {missing[:5]}'
-    # Escape '<' so an accidental '</script>' inside prose can never break the bundle.
-    bundle = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
-    write(os.path.join(ROOT, lang, 'data', 'book.js'), 'window.BOOK_DATA = ' + bundle + ';\n')
-    total = sum(len(v) for v in data.values())
-    print(f'{lang}: {len(data)} sections, {total:,} chars -> {lang}/data/book.js')
+    missing_in_source = []
+    fallbacks_used = 0
+
+    for i, node in enumerate(nodes, start=1):
+        rel_path = get_relative_chunk_path(i, node)
+        lang_file = ROOT / lang / rel_path
+        source_file = ROOT / SOURCE_LANG / rel_path
+
+        if lang_file.exists():
+            data[node['id']] = lang_file.read_text(encoding='utf-8')
+        elif lang != SOURCE_LANG and source_file.exists():
+            data[node['id']] = source_file.read_text(encoding='utf-8')
+            fallbacks_used += 1
+        else:
+            missing_in_source.append(str(rel_path))
+
+    if missing_in_source:
+        raise FileNotFoundError(
+            f'Missing required {SOURCE_LANG!r} files: {missing_in_source[:5]}'
+        )
+
+    # Экранируем '<', чтобы случайный тег '</script>' в тексте не сломал JS-бандл
+    json_str = json.dumps(data, ensure_ascii=False, separators=(',', ':'))
+    safe_bundle = json_str.replace('<', '\\u003c')
+
+    output_file = ROOT / lang / 'data' / 'book.js'
+    output_file.parent.mkdir(parents=True, exist_ok=True)
+    output_file.write_text(f'window.BOOK_DATA = {safe_bundle};\n', encoding='utf-8', newline='\n')
+
+    # Вывод статистики
+    total_chars = sum(len(text) for text in data.values())
+    fallback_note = f' (fallback to {SOURCE_LANG}: {fallbacks_used})' if fallbacks_used else ''
+    print(f'{lang}: {len(data)} sections, {total_chars:,} chars -> {lang}/data/book.js{fallback_note}')
+
+
+def main() -> None:
+    tree = load_structure()
+    nodes = flatten_nodes(tree)
+
+    # Всегда собираем эталонный язык первым, затем все целевые
+    all_langs = [SOURCE_LANG, *TARGET_LANGS]
+    for lang in all_langs:
+        build_language_bundle(lang, nodes)
+
+
+if __name__ == '__main__':
+    main()
