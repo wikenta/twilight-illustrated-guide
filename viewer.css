@@ -92,14 +92,15 @@ body {
 }
 
 /* Автоматические кавычки вокруг цитаты */
-.content blockquote::before { content: open-quote; margin-right: -0.25em; }
-.content blockquote::after { content: close-quote; margin-left: -0.25em; }
+.content figure:not(.conversation) blockquote::before { content: open-quote; margin-right: -0.25em; }
+.content figure:not(.conversation) blockquote::after { content: close-quote; margin-left: -0.25em; }
 
 /* Если внутри blockquote появятся абзацы <p>, кавычки не дублируются */
 .content blockquote p {
   text-indent: 0;
   margin-bottom: 0.6em;
 }
+.content .conversation blockquote p::before { content: '— '; }
 .content blockquote p:last-child {
   margin-bottom: 0;
 }
